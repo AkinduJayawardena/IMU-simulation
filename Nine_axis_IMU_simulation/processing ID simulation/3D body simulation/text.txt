@@ -1,0 +1,6 @@
+1. add the code for ESP32 in  BNO055 sensor unit 
+2. 0x2F sensor only simulate hear , as a spin of man
+3. run processing software code "sketch 3dbody" file
+
+
+(Dont think about BLE codes, they do not need for this)
